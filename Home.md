@@ -1,3 +1,4 @@
-# Welcome to the discord-downtime-notifier wiki!
 ## Table of Contents:
-* Add the pages here.
+* [Getting a Discord Bot Token](https://github.com/moonstar-x/discord-downtime-notifier/wiki/Getting-a-Discord-Bot-Token)
+* [Adding Your Bot To Your Server](https://github.com/moonstar-x/discord-downtime-notifier/wiki/Adding-Your-Bot-To-Your-Server)
+* [Getting User, Channel and Server IDs](https://github.com/moonstar-x/discord-downtime-notifier/wiki/Getting-User,-Channel-and-Server-IDs)
